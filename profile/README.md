@@ -1,21 +1,21 @@
 # Menisphere Technologies
 
-Building intelligent software solutions for agriculture, business automation, and digital transformation.
+Building intelligent solutions in Artificial Intelligence, Agritech, SaaS, Web Applications, Mobile Applications, and Digital Transformation.
 
-## Our Mission
-Empowering people and industries through innovative technology.
+## Mission
+Empowering businesses and communities through innovative technology.
 
 ## Focus Areas
 - Artificial Intelligence
 - Agritech Solutions
-- SaaS Platforms
+- SaaS Products
 - Web Applications
 - Mobile Applications
-- IoT Systems
+- IoT & Automation
 
-## Products
+## Flagship Product
 ### Smart Crop Advisor
-AI-powered crop monitoring, disease detection, weather insights, and market intelligence.
+AI-powered agriculture platform providing disease detection, weather intelligence, market insights, and decision support for farmers.
 
 ## Technology Stack
 - Flutter
@@ -23,7 +23,17 @@ AI-powered crop monitoring, disease detection, weather insights, and market inte
 - FastAPI
 - Firebase
 - OpenAI
-- IoT
+- GitHub Actions
+- Cloud Infrastructure
+
+## Organization Repositories
+- menisphere-web
+- menisphere-mobile
+- menisphere-api
+- menisphere-ai
+- menisphere-docs
+- menisphere-design
+- menisphere-infra
 
 ## Founder & CEO
 Prashant Meni
