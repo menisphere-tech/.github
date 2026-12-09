@@ -1,81 +1,57 @@
-# Menisphere Technologies Pvt. Ltd.
+# Menisphere Technologies
 
-**Menisphere Technologies builds intelligent technology products using artificial intelligence, software engineering, cloud infrastructure, and connected systems.**
+**Build useful technology. Connect people and information. Apply AI responsibly.**
 
-We are a technology company based in Bengaluru, Karnataka, India, focused on creating accessible, practical products for real-world users. The organization brings together applied AI, software engineering, cloud infrastructure, mobile and web platforms, and connected systems.
+Menisphere Technologies is a Bengaluru-based technology company focused on practical software products and connected systems. Our work spans applied artificial intelligence, mobile and web software, backend services, cloud infrastructure, and digital experiences.
 
-**Founder & CEO:** Prashant Meni  
-**Location:** Bengaluru, Karnataka, India  
-**Website:** [menisphere.tech](https://menisphere.tech)  
-**Organization:** [github.com/menisphere-tech](https://github.com/menisphere-tech)
+| | |
+|---|---|
+| **Founder & CEO** | Prashant Meni |
+| **Headquarters** | Bengaluru, Karnataka, India |
+| **Website** | [menisphere.tech](https://menisphere.tech) |
+| **GitHub** | [github.com/menisphere-tech](https://github.com/menisphere-tech) |
 
-## Mission
+## What we do
 
-Menisphere Technologies builds dependable, user-centred technology that helps people make better decisions and solve everyday challenges. Our engineering work prioritises clarity, security, maintainability, and responsible use of emerging technologies.
+We build technology around real user needs, with an emphasis on clear experiences, dependable engineering, security, and maintainability. Our company identity is broader than any single product or technology stack.
 
-## GenKrishi
+## Flagship product: GenKrishi
 
-[GenKrishi](https://github.com/menisphere-tech/Genkrishi_app) is Menisphere Technologies' flagship agriculture technology platform. It is designed to make agricultural information and digital tools more accessible to farmers, with a focus on practical decision support and connected agricultural experiences.
+[GenKrishi](https://github.com/menisphere-tech/Genkrishi_app) is our agriculture technology platform initiative. It aims to bring practical agricultural information and digital connections into an accessible experience for farmers and buyers.
 
-The product roadmap includes:
+Areas of product development include crop-health assistance, crop advisory, weather and market information, farmer-to-buyer discovery, agricultural community experiences, and connected farming systems. **These are product capability areas, not a representation that every feature is currently released.** Check the product documentation and current application before describing feature availability.
 
-- AI-assisted crop-health and image analysis
-- Crop advisory and agricultural conversational assistance
-- Location-relevant weather information
-- Agricultural market information and price context
-- Farmer-to-buyer discovery and produce communication
-- Agricultural community and social features
-- Smart farming, IoT, and connected-system integrations
+> The autonomous smart farming drone is a separate college major project and is not part of Menisphere's startup product portfolio.
 
-These areas describe product direction; availability and feature status should be verified against the current release. The autonomous smart farming drone college major project is separate and is not presented as a Menisphere startup product.
+## Technology
 
-## Technology ecosystem
+The accessible GenKrishi implementation includes technologies such as Expo, React Native, React, Node.js, Express, MongoDB/Mongoose, Firebase, WebSockets, Docker, Kubernetes, and AI provider integrations. Actual technology choices vary by repository and are documented against implementation evidence.
 
-The technologies used by the accessible implementation are:
+## Explore the organization
 
-- **Mobile and web:** Expo, React, React Native, React Native Web
-- **Backend:** Node.js and Express
-- **Data:** MongoDB with Mongoose
-- **Applied AI:** OpenAI, Google Gemini, Sarvam AI
-- **Real-time features:** WebSockets
-- **Infrastructure:** Docker, Kubernetes, Render, Expo Application Services
-- **Automation:** GitHub Actions
-- **Firebase:** Authentication and application services
-
-This ecosystem reflects confirmed code in existing repositories. Technology selections may evolve as the product architecture matures.
-
-## Repository directory
-
-| Repository | Purpose | Status |
+| Area | Repository | Purpose |
 |---|---|---|
-| [.github](https://github.com/menisphere-tech/.github) | Organization profile and public-facing GitHub configuration | Active |
-| [menisphere-docs](https://github.com/menisphere-tech/menisphere-docs) | Company, product, policy, and investor-facing documentation | Active |
-| [Genkrishi_app](https://github.com/menisphere-tech/Genkrishi_app) | GenKrishi Expo application and embedded Express backend monorepo | Active, private |
-| [Menisphere.tech](https://github.com/menisphere-tech/Menisphere.tech) | Company website implementation | In development, private |
-| [menisphere-web](https://github.com/menisphere-tech/menisphere-web) | Public repository for web applications and website work | Verify implementation |
-| [menisphere-mobile](https://github.com/menisphere-tech/menisphere-mobile) | Public repository for mobile application work | Verify implementation |
-| [menisphere-api](https://github.com/menisphere-tech/menisphere-api) | Public repository for backend APIs and services | Verify implementation |
-| [menisphere-ai](https://github.com/menisphere-tech/menisphere-ai) | Public repository for AI and machine-learning services | Verify implementation |
-| [menisphere-design](https://github.com/menisphere-tech/menisphere-design) | Branding and design assets | Verify implementation |
-| [menisphere-infra](https://github.com/menisphere-tech/menisphere-infra) | Infrastructure, DevOps, and deployment configuration | Verify implementation |
-| [Genkrishi](https://github.com/menisphere-tech/Genkrishi) | Additional private GenKrishi implementation repository | Verify scope |
+| Company | [menisphere-docs](https://github.com/menisphere-tech/menisphere-docs) | Company, product, brand, policy, and developer documentation |
+| Product | [Genkrishi_app](https://github.com/menisphere-tech/Genkrishi_app) | Private GenKrishi application monorepo |
+| Company website | [Menisphere.tech](https://github.com/menisphere-tech/Menisphere.tech) | Private website implementation |
+| Web | [menisphere-web](https://github.com/menisphere-tech/menisphere-web) | Reserved repository for web product development; currently empty |
+| Mobile | [menisphere-mobile](https://github.com/menisphere-tech/menisphere-mobile) | Reserved repository for mobile product development; currently empty |
+| APIs | [menisphere-api](https://github.com/menisphere-tech/menisphere-api) | Reserved repository for API development; currently empty |
+| AI | [menisphere-ai](https://github.com/menisphere-tech/menisphere-ai) | Reserved repository for AI development; currently empty |
+| Design | [menisphere-design](https://github.com/menisphere-tech/menisphere-design) | Reserved repository for approved design assets; currently empty |
+| Infrastructure | [menisphere-infra](https://github.com/menisphere-tech/menisphere-infra) | Reserved repository for infrastructure code; currently empty |
 
-## Engineering and collaboration
+The private [Genkrishi](https://github.com/menisphere-tech/Genkrishi) repository is also present in the organization; its scope is being reviewed before it is described as an active product component.
 
-- [Documentation](https://github.com/menisphere-tech/menisphere-docs)
-- [Contribution guidance](https://github.com/menisphere-tech/menisphere-docs/blob/main/CONTRIBUTING.md)
-- [Security policy](https://github.com/menisphere-tech/menisphere-docs/blob/main/SECURITY.md)
-- [Company website](https://menisphere.tech)
-- [Report a repository issue](https://github.com/menisphere-tech/.github/issues)
+## Work with us
 
-Security reports should not be published in public issues. Use a private channel available through the official Menisphere organization.
+- Read the [company and product documentation](https://github.com/menisphere-tech/menisphere-docs).
+- Review the [contribution guidance](https://github.com/menisphere-tech/menisphere-docs/blob/main/CONTRIBUTING.md).
+- Review the [security policy](https://github.com/menisphere-tech/menisphere-docs/blob/main/SECURITY.md).
+- Visit [menisphere.tech](https://menisphere.tech).
 
-## Company profile
-
-- [Company profile](https://github.com/menisphere-tech/menisphere-docs/blob/main/company/company-profile.md)
-- [Brand guidelines](https://github.com/menisphere-tech/menisphere-docs/blob/main/company/brand-guidelines.md)
-- [GenKrishi product brief](https://github.com/menisphere-tech/menisphere-docs/blob/main/roadmap/genkrishi-product-brief.md)
+We welcome thoughtful collaboration, practical engineering, and responsible innovation.
 
 ---
 
-**Menisphere Technologies Pvt. Ltd.** · Bengaluru, Karnataka, India
+**Menisphere Technologies** · Bengaluru, India
