@@ -5,7 +5,13 @@
   <em>Building intelligent products and engineering systems across software, AI, and connected technology.</em>
 </p>
 
-Menisphere is a technology startup designed to build and operate products across multiple domains. Our engineering ecosystem brings together product development, AI and research, platform engineering, design, and connected systems.
+<p align="center">
+  <a href="./profile/menisphere-logo.svg">
+    <img src="./profile/menisphere-logo.svg" alt="Animated Menisphere Technologies logo" width="700" />
+  </a>
+</p>
+
+Menisphere is a technology startup designed to build and operate products across multiple domains. Our engineering ecosystem brings together product development, AI and research, platform engineering, software engineering, cloud infrastructure and connected systems.
 
 We aim to build a company where teams collaborate through shared engineering standards, clear ownership, open technical discussion, and responsible product development.
 
@@ -23,7 +29,7 @@ These are company-wide domains and areas of focus. Team size, staffing, and acti
 ## Products and initiatives
 
 ### GenKrishi
-GenKrishi is an agriculture-focused digital product initiative within Menisphere. Its product direction includes farmer-oriented digital services, crop-health assistance, local weather and market information, and farmer-to-buyer connections.
+GenKrishi is an agriculture-focused digital product initiative within Menisphere. Its product direction includes farmer-oriented digital services, crop-health assistance, local weather and market information, and connections between farmers and buyers.
 
 We distinguish released features from prototypes, research and roadmap items. Product capabilities and performance claims are published only when verified.
 
